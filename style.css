@@ -1,0 +1,77 @@
+body {
+  font: 18px/1.6 system-ui, sans-serif;
+  margin: 0;
+  color: #17212b;
+  background: #f7f9fc;
+}
+
+main {
+  max-width: 56rem;
+  margin: 3rem auto;
+  padding: 1.5rem;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.06);
+}
+
+h1 {
+  margin-top: 0;
+}
+
+form {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+input, button {
+  font: inherit;
+  padding: 0.6rem;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+button {
+  cursor: pointer;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin: 0.6rem 0;
+  padding: 0.5rem 0.75rem;
+  background: #f1f5f9;
+  border-radius: 8px;
+}
+
+li button {
+  flex-shrink: 0;
+}
+
+#message {
+  min-height: 1.5em;
+  color: #245b37;
+}
+
+:focus-visible {
+  outline: 3px solid #154c79;
+  outline-offset: 3px;
+}
+
+@media (max-width: 600px) {
+  main {
+    margin: 1rem;
+    padding: 1rem;
+  }
+
+  form {
+    align-items: stretch;
+  }
+
+  input {
+    flex: 1 1 100%;
+  }
+}
